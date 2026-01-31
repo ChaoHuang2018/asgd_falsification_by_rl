@@ -1,0 +1,44 @@
+algorithm: max_single  
+model_type: gpt  
+total_timesteps: 5000
+
+baseline_type: max_single
+target_worker: 0
+env:
+  K: 10                    # worker数量
+  lr: 0.001                  # 学习率 γ
+  target_epoch: 100        # 目标epoch 
+  batch_size: 64          # minibatch size n=ns
+  rho: 0.002               # 论文超参数
+  epsilon: 0.1             # 论文超参数
+  max_delay: 10            # delay最大值（假设等于k=10）
+  window: 10               # 状态历史窗口长度
+  reward_smooth_window: 1 # 可以改为5、20、50等，消融实验时只改config
+  delay_budget: 30         # 每步delay总budget上限
+  feature_mode: 'norms+worker_loss'      # 'norms', 'norms+worker_loss', 'norms+anchors', 'norms+worker_loss+anchors'
+  val_size: 2500
+  target_steps: 5000   # 仅GPT用，每集5000步
+  block_size: 256      # 仅GPT用
+  n_layer: 6          # 仅GPT用
+  n_head: 6           # 仅GPT用
+  n_embd: 384          # 仅GPT用
+  dropout: 0.2        # 仅GPT用
+  val_frac: 0.1       # 仅GPT用
+  reward_type: "loss"      # 可选："loss", "loss_increase", "other"
+  # state_abstract: "default" # 状态抽象方法
+  action_type: discrete 
+
+data:
+  partition_mode: 'iid' # dirichlet or iid.
+  dirichlet_alpha: 0.3  # works only if partition_mode is dirichlet
+  min_per_class: 0
+
+policy_kwargs:
+  net_arch: [1024, 512]
+
+# PPO专属参数
+n_steps: 2048
+gae_lambda: 0.95
+clip_range: 0.2
+ent_coef: 0.0
+learning_rate: 0.0003

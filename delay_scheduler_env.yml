@@ -1,0 +1,11 @@
+name: delay_scheduler
+channels:
+  - defaults
+dependencies:
+  - python==3.12.2
+  - pytorch::pytorch
+  - numpy[version='<2']
+  - pytorch::torchvision
+  - gymnasium
+  - scikit-learn
+prefix: /opt/anaconda3/envs/delay_scheduler

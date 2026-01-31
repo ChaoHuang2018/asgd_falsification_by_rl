@@ -1,0 +1,5 @@
+python train.py configs/ppo_async_gpt.yaml --seed=1
+python train.py configs/ppo_async_gpt.yaml --seed=11
+python train.py configs/ppo_async_gpt.yaml --seed=21
+python train.py configs/ppo_async_gpt.yaml --seed=31
+python train.py configs/ppo_async_gpt.yaml --seed=41

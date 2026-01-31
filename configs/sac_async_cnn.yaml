@@ -1,0 +1,29 @@
+algorithm: SAC    
+model_type: cnn
+total_timesteps: 200000
+
+baseline_type: policy
+env:
+  K: 10                    # worker数量
+  lr: 0.1                  # 学习率 γ
+  target_epoch: 200        # 目标epoch 
+  batch_size: 128          # minibatch size n=ns
+  rho: 0.002               # 论文超参数
+  epsilon: 0.1             # 论文超参数
+  max_delay: 10            # delay最大值（假设等于k=10）
+  window: 10               # 状态历史窗口长度
+  delay_budget: 30         # 每步delay总budget上限
+  reward_type: "loss"      # 可选："loss", "loss_increase", "other"
+  # state_abstract: "default" # 状态抽象方法
+  action_type: continuous
+
+policy_kwargs:
+  net_arch: [512, 256]
+
+# SAC专属参数
+buffer_size: 100000
+ent_coef: "auto"
+learning_rate: 0.0003
+tau: 0.005
+train_freq: 1
+gradient_steps: 1

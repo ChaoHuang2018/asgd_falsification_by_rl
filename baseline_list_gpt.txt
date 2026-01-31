@@ -1,0 +1,7 @@
+python run_baseline.py configs/ppo_async_gpt.yaml --seed 100000 --policy_path logs/ppo_gpt_2025-07-30/exp_274146_0_16-22-24_26211/checkpoints/policy_episode60.zip
+python run_baseline.py configs/baseline_random_gpt.yaml --seed 100002
+python run_baseline.py configs/baseline_max_single_gpt.yaml --seed 100002
+python run_baseline.py configs/baseline_max_multi_gpt.yaml --seed 100002
+python run_baseline.py configs/baseline_all_max_gpt.yaml --seed 100002
+python run_baseline.py configs/baseline_syncsgd_gpt.yaml --seed 100002
+python run_baseline.py configs/baseline_extreme_gpt.yaml --seed 100002

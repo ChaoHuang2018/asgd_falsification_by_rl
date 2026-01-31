@@ -1,0 +1,59 @@
+### --- 机器学习特定项 --- ###
+# 模型权重文件 (各种后缀)
+*.h5
+*.pth
+*.pt
+*.onnx
+*.pb
+*.ckpt
+*.model
+*.weights
+*.bin
+*.joblib
+*.pickle
+*.pkl
+
+# 压缩包 (您特别提到的)
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# 数据集目录 (通常手动创建，不应追踪)
+data/
+datasets/
+raw_data/
+processed_data/
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+
+# 实验日志与可视化 (如 TensorBoard, WandB)
+runs/
+logs/
+mlruns/
+wandb/
+lightning_logs/
+
+### --- 常见 Python 杂项 --- ###
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+
+### --- IDE 与 系统文件 --- ###
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+### --- 导出结果 --- ###
+figures/
+plots/
+results/

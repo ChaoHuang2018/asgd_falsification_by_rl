@@ -1,0 +1,6 @@
+python run_baseline.py configs/ppo_async_cnn.yaml --seed 100000 --policy_path logs/ppo_cnn_2025-09-18/exp_321807_1_16-19-53_14263/ppo_cnn_asyncsgd_policy.zip
+python run_baseline.py configs/baseline_random.yaml --seed 100000
+python run_baseline.py configs/baseline_max_single.yaml --seed 100000
+python run_baseline.py configs/baseline_max_multi.yaml --seed 100000
+python run_baseline.py configs/baseline_all_max.yaml --seed 100000
+python run_baseline.py configs/baseline_syncsgd.yaml --seed 100000

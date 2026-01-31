@@ -1,0 +1,30 @@
+algorithm: SAC    
+model_type: gpt
+total_timesteps: 2000
+
+baseline_type: policy
+env:
+  K: 10                    # worker数量
+  lr: 0.1                  # 学习率 γ
+  target_epoch: 5        # 目标epoch 
+  batch_size: 32          # minibatch size n=ns
+  block_size: 64      # 仅GPT用
+  n_layer: 2          # 仅GPT用
+  n_head: 2           # 仅GPT用
+  n_embd: 64          # 仅GPT用
+  dropout: 0.1        # 仅GPT用
+  val_frac: 0.1       # 仅GPT用
+  reward_type: "loss"      # 可选："loss", "loss_increase", "other"
+  # state_abstract: "default" # 状态抽象方法
+  action_type: continuous
+
+policy_kwargs:
+  net_arch: [512, 256]
+
+# SAC专属参数
+buffer_size: 100000
+ent_coef: "auto"
+learning_rate: 0.0003
+tau: 0.005
+train_freq: 1
+gradient_steps: 1

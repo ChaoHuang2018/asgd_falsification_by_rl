@@ -1,0 +1,18 @@
+AsyncCnnDelay-v0:
+  n_envs: 1
+  n_timesteps: 76010           # 可被 -n 覆盖，这里占位即可
+  policy: "MlpPolicy"
+  normalize: false
+
+  # PPO 默认基线（会被 --hyperparams/调参覆盖）
+  learning_rate: 0.0003
+  n_steps: 2048
+  batch_size: 64
+  n_epochs: 10
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.0
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  policy_kwargs: "dict()"

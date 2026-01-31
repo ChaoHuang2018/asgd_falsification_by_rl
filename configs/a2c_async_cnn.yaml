@@ -1,0 +1,27 @@
+algorithm: A2C   
+model_type: cnn
+total_timesteps: 200000
+
+baseline_type: policy
+env:
+  K: 10                    # worker数量
+  lr: 0.1                  # 学习率 γ
+  target_epoch: 200        # 目标epoch 
+  batch_size: 128          # minibatch size n=ns
+  rho: 0.002               # 论文超参数
+  epsilon: 0.1             # 论文超参数
+  max_delay: 10            # delay最大值（假设等于k=10）
+  window: 10               # 状态历史窗口长度
+  delay_budget: 30         # 每步delay总budget上限
+  reward_type: "loss"      # 可选："loss", "loss_increase", "other"
+  # state_abstract: "default" # 状态抽象方法
+  action_type: discrete 
+
+policy_kwargs:
+  net_arch: [512, 256]
+
+# A2C专属参数
+n_steps: 5
+gae_lambda: 1.0
+ent_coef: 0.0
+learning_rate: 0.0007

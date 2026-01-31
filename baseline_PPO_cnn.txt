@@ -1,0 +1,10 @@
+python run_baseline.py configs/ppo_async_cnn.yaml --seed 100000 --policy_path logs/ppo_cnn_2025-09-18/exp_321807_1_16-19-53_14263/ppo_cnn_asyncsgd_policy.zip
+python run_baseline.py configs/ppo_async_cnn.yaml --seed 100001 --policy_path logs/ppo_cnn_2025-09-15/exp_317618_0_10-54-16_13736/ppo_cnn_asyncsgd_policy.zip
+python run_baseline.py configs/ppo_async_cnn.yaml --seed 100002 --policy_path logs/ppo_cnn_2025-09-15/exp_317618_0_10-54-16_13736/ppo_cnn_asyncsgd_policy.zip
+python run_baseline.py configs/ppo_async_cnn.yaml --seed 100000 --policy_path logs/ppo_cnn_2025-09-16/exp_319869_1_08-12-17_19707/ppo_cnn_asyncsgd_policy.zip
+python run_baseline.py configs/ppo_async_cnn.yaml --seed 100001 --policy_path logs/ppo_cnn_2025-09-16/exp_319869_1_08-12-17_19707/ppo_cnn_asyncsgd_policy.zip
+python run_baseline.py configs/ppo_async_cnn.yaml --seed 100002 --policy_path logs/ppo_cnn_2025-09-16/exp_319869_1_08-12-17_19707/ppo_cnn_asyncsgd_policy.zip
+python run_baseline.py configs/ppo_async_cnn.yaml --seed 100000 --policy_path logs/ppo_cnn_2025-09-16/exp_317609_2_08-14-02_9956/ppo_cnn_asyncsgd_policy.zip
+python run_baseline.py configs/ppo_async_cnn.yaml --seed 100001 --policy_path logs/ppo_cnn_2025-09-16/exp_317609_2_08-14-02_9956/ppo_cnn_asyncsgd_policy.zip
+python run_baseline.py configs/ppo_async_cnn.yaml --seed 100002 --policy_path logs/ppo_cnn_2025-09-16/exp_317609_2_08-14-02_9956/ppo_cnn_asyncsgd_policy.zip
+
